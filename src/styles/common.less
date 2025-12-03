@@ -1,0 +1,112 @@
+@import "./variables.less";
+
+.card {
+  position: relative;
+  background: @bg-card;
+  border-radius: @radius-lg;
+  padding: 32rpx;
+  border: 2rpx solid @border;
+  box-shadow: @shadow-soft;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.card:active {
+  transform: scale(0.995);
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: 800;
+  margin-bottom: 24rpx;
+  color: @text;
+  letter-spacing: 1rpx;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  background: linear-gradient(135deg, @primary-weak 0%, fade(@accent, 20%) 100%);
+  color: @primary-strong;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.pill {
+  padding: 10rpx 20rpx;
+  border-radius: 999rpx;
+  background: @primary-weak;
+  color: @primary-strong;
+  font-size: 24rpx;
+  display: inline-flex;
+  align-items: center;
+  gap: 8rpx;
+  font-weight: 700;
+}
+
+.btn-primary {
+  width: 100%;
+  background: linear-gradient(135deg, #FFB4D0 0%, @primary-strong 100%);
+  color: #fff;
+  border: none;
+  border-radius: 999rpx;
+  padding: 26rpx;
+  font-size: 30rpx;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 16rpx 32rpx rgba(255, 107, 149, 0.3);
+  transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.btn-primary:active {
+  transform: scale(0.96);
+  box-shadow: 0 8rpx 16rpx rgba(255, 107, 149, 0.2);
+}
+
+.btn-ghost {
+  width: 100%;
+  background: transparent;
+  color: @primary-strong;
+  border: 3rpx solid fade(@primary, 30%);
+  border-radius: 999rpx;
+  padding: 24rpx;
+  font-size: 30rpx;
+  font-weight: 700;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.btn-ghost:active {
+  background: fade(@primary, 5%);
+  transform: scale(0.98);
+}
+
+.btn-danger {
+  width: 100%;
+  background: linear-gradient(135deg, #FFC1C8, #FF7F8A);
+  color: #fff;
+  border: none;
+  border-radius: 999rpx;
+  padding: 24rpx;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 12rpx 24rpx rgba(255, 127, 138, 0.22);
+  transition: all 0.2s ease;
+}
+
+.btn-danger:active {
+  transform: scale(0.96);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.space-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

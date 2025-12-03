@@ -1,0 +1,37 @@
+{
+  "name": "wechat-eat-helper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Taro + React + TS 微信盲盒点餐小程序雏形",
+  "scripts": {
+    "dev:weapp": "set \"NODE_ENV=production\" && taro build --type weapp --watch",
+    "dev:weapp:dev": "taro build --type weapp --watch",
+    "build:weapp": "taro build --type weapp",
+    "dev:h5": "taro build --type h5 --watch",
+    "build:h5": "taro build --type h5"
+  },
+  "dependencies": {
+    "@tarojs/components": "3.6.22",
+    "@tarojs/react": "3.6.22",
+    "@tarojs/runtime": "3.6.22",
+    "@tarojs/taro": "3.6.22",
+    "dayjs": "^1.11.13",
+    "nanoid": "^4.0.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.9",
+    "@babel/preset-react": "^7.28.5",
+    "@tarojs/cli": "3.6.22",
+    "@tarojs/plugin-framework-react": "3.6.22",
+    "@tarojs/plugin-html": "3.6.22",
+    "@tarojs/plugin-platform-weapp": "3.6.22",
+    "@tarojs/taro-loader": "^3.6.22",
+    "@tarojs/webpack5-runner": "3.6.22",
+    "@types/react": "^18.2.22",
+    "babel-preset-taro": "^4.1.9",
+    "typescript": "^5.3.3",
+    "webpack": "^5.103.0"
+  }
+}

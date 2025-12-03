@@ -1,0 +1,205 @@
+@import "../../styles/variables.less";
+@import "../../styles/common.less";
+
+.filters-row {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  margin-bottom: 8rpx;
+}
+
+.type-switch {
+  display: flex;
+  gap: 12rpx;
+}
+
+.pill.filter {
+  padding: 10rpx 22rpx;
+  background: fade(@primary, 10%);
+  border: 2rpx solid fade(@primary, 20%);
+}
+
+.pill.filter.active {
+  background: @primary-weak;
+  border-color: @primary;
+}
+
+.search {
+  flex: 1;
+  background: #fff;
+  border-radius: 999rpx;
+  border: 2rpx solid @border;
+  padding: 8rpx 24rpx;
+}
+
+.search input {
+  width: 100%;
+  font-size: 26rpx;
+}
+
+.search-placeholder {
+  color: @text-secondary;
+}
+
+.month-group {
+  margin-bottom: 16rpx;
+}
+
+.group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12rpx 8rpx;
+}
+
+.group-title {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: @text;
+}
+
+.group-meta {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  color: @text-secondary;
+  font-size: 24rpx;
+}
+
+.group-count {
+  padding: 6rpx 12rpx;
+  background: fade(@primary, 10%);
+  border-radius: 999rpx;
+  color: @primary-strong;
+}
+
+.chevron {
+  transition: transform 0.2s ease;
+}
+
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+.record {
+  margin-bottom: 20rpx;
+  border: 1rpx solid @border;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.name {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: @text;
+}
+
+.place {
+  color: @text-secondary;
+  margin-top: 4rpx;
+  font-size: 26rpx;
+}
+
+.record-image {
+  width: 100%;
+  height: 240rpx;
+  border-radius: @radius-md;
+  background: @bg-page;
+  object-fit: cover;
+}
+
+.record-image.placeholder {
+  display: none; // Hide placeholder in history to keep it clean
+}
+
+.time {
+  color: @accent;
+  font-size: 24rpx;
+  font-weight: 600;
+  background: fade(@accent, 10%);
+  padding: 4rpx 12rpx;
+  border-radius: 8rpx;
+  align-self: flex-start;
+}
+
+.empty {
+  text-align: center;
+  color: @text-secondary;
+  padding: 60rpx 0;
+}
+
+.record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20rpx;
+}
+
+.record-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+.record-tags {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.pill.type {
+  padding: 6rpx 16rpx;
+  font-size: 22rpx;
+  font-weight: 700;
+}
+
+.pill.type.dish {
+  background: fade(@primary, 12%);
+  color: @primary-strong;
+}
+
+.pill.type.drink {
+  background: fade(@accent, 14%);
+  color: darken(@accent, 10%);
+}
+
+.pill.type.order {
+  background: fade(@accent, 12%);
+  color: @accent;
+}
+
+.delete-btn {
+  color: #ff6b6b;
+  font-size: 24rpx;
+  padding: 4rpx 10rpx;
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  padding: 10rpx 12rpx;
+  border: 1rpx solid @border;
+  border-radius: @radius-md;
+  background: @bg-page;
+}
+
+.order-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+
+.order-qty {
+  font-weight: 700;
+  color: @text;
+}

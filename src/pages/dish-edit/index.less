@@ -1,0 +1,101 @@
+@import "../../styles/variables.less";
+@import "../../styles/common.less";
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 32rpx;
+  margin-bottom: 40rpx;
+  padding: 40rpx 30rpx;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.field Input,
+.field Textarea {
+  width: 100%;
+  background: @bg-page;
+  border: 1rpx solid transparent;
+  border-radius: @radius-md;
+  padding: 20rpx 24rpx;
+  font-size: 30rpx;
+  color: @text;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  height: 80rpx;
+  line-height: 40rpx;
+  display: block;
+}
+
+.field Input:focus,
+.field Textarea:focus {
+  border-color: @primary;
+  background: #fff;
+  box-shadow: 0 0 0 4rpx fade(@primary, 10%);
+}
+
+.label {
+  color: @text;
+  font-weight: 700;
+  font-size: 30rpx;
+  margin-left: 8rpx;
+}
+
+.picker {
+  width: 100%;
+  padding: 20rpx 24rpx;
+  border: 1rpx solid transparent;
+  border-radius: @radius-md;
+  background: @bg-page;
+  color: @text;
+  font-size: 30rpx;
+  box-sizing: border-box;
+  min-height: 80rpx;
+  display: flex;
+  align-items: center;
+}
+
+.upload {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 24rpx;
+}
+
+.preview {
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: @radius-md;
+  border: 1rpx solid @border;
+  background: @bg-page;
+  object-fit: cover;
+}
+
+.placeholder {
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: @radius-md;
+  border: 2rpx dashed @accent;
+  background: fade(@accent, 5%);
+  color: @accent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.upload-btn {
+  margin: 0 !important;
+  background: fade(@primary, 10%);
+  color: @primary-strong;
+  border-radius: 999rpx;
+  font-weight: 700;
+  border: none;
+  padding: 10rpx 30rpx;
+  font-size: 28rpx;
+}
